@@ -88,7 +88,7 @@ public class _010_MergeSortedOverlappingIntervals {
             }
         }
 
-        // Store the final active interval, which is not added inside the loop.
+        // edge case - Store the final active interval, which is not added inside the loop.
         mergedList.add(new int[]{s, e});
 
         // Convert List<int[]> to int[][].
