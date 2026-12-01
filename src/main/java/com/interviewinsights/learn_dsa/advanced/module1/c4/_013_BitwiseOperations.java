@@ -34,6 +34,10 @@ public class _013_BitwiseOperations {
     }
 
     /** Counts the set bits using Brian Kernighan's algorithm. */
+    // The time complexity is: O(K)
+    // where K is the number of set bits (1s) in number.
+    // For a fixed-size Java int with 32 bits, K <= 32, so technically it is:
+    // O(1) and Auxiliary space is: O(1)
     private static int countSetBits(int number) {
         int count = 0;
         while (number != 0) {
