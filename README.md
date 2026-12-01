@@ -33,6 +33,7 @@ Data structures and algorithms, organized by difficulty and module.
 | 21 | Nth Fibonacci number                          | Apply base cases `F(0)=0`, `F(1)=1`, then recurse with `F(N)=F(N-1)+F(N-2)`; repeated subproblems make naive recursion exponential. |      `O(2^N)`        |        `O(N)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c6/_021_NthFibonacci.java) |
 | 22 | Maximum decreasing subarray sum               | Reset the run when adjacent values are not strictly decreasing, then track the largest run sum in one pass using constant space.   |        `O(N)`        |        `O(1)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c7/_022_MaximumDecreasingSubarraySum.java) |
 | 23 | Count pairs with set bit in AND              | For each query, count values containing the bit and calculate `K * (K - 1) / 2`; this direct approach takes `O(NQ)` time.             |        `O(NQ)`        |        `O(Q)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c7/_023_CountPairsWithSetBitInAnd.java) |
+| 24 | Calculate power using recursion               | Compare direct recursion `O(N)` with exponentiation by squaring, which halves the exponent for `O(log N)` time and stack space.    | `O(N)` / `O(log N)`  | `O(N)` / `O(log N)`  | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c8/_024_PowerUsingRecursion.java) |
 
 \* Individual mask operations are `O(1)`; counting set bits takes `O(K)`, where `K` is the number of set bits.
 
