@@ -22,6 +22,9 @@ Data structures and algorithms, organized by difficulty and module.
 | 10 | Merge sorted overlapping intervals             | Compare each interval with the active merged interval; extend its end when they overlap, otherwise store it and start a new interval.       |        `O(N)`        |        `O(N)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c3/_010_MergeSortedOverlappingIntervals.java) |
 | 11 | Insert and merge interval                      | Sorted, non-overlapping input allows one pass: copy intervals before the overlap, expand the merged range, then append the remaining intervals. |        `O(N)`        |        `O(N)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c3/_011_InsertAndMergeInterval.java)      |
 | 12 | First missing positive                        | The answer is in `1..N+1`; replace irrelevant values, mark present values in-place, then return the first unmarked position.               |        `O(N)`        |        `O(1)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c3/_012_FirstMissingPositive.java)        |
+| 13 | Bitwise operations                            | Apply masks with shifts, AND, OR, and XOR to inspect, set, clear, toggle, count, and isolate bits in constant time per operation.       |        `O(1)`*       |        `O(1)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c4/_013_BitwiseOperations.java)          |
+
+\* Individual mask operations are `O(1)`; counting set bits takes `O(K)`, where `K` is the number of set bits.
 
 The maximum subarray solution also includes a variant that returns the start and end indices of the best subarray.
 
