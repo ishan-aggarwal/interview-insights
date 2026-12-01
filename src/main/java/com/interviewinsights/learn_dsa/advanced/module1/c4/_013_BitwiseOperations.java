@@ -45,6 +45,11 @@ public class _013_BitwiseOperations {
         return count;
     }
 
+    /** Returns whether {@code number} is a positive power of two. */
+    private static boolean isPowerOfTwo(int number) {
+        return number > 0 && (number & (number - 1)) == 0;
+    }
+
     public static void main(String[] args) {
         int number = 10; // Binary: 1010
         int position = 2;
@@ -55,5 +60,8 @@ public class _013_BitwiseOperations {
         System.out.println("Toggle bit: " + toggleBit(number, position));
         System.out.println("Clear rightmost set bit: " + clearRightmostSetBit(number));
         System.out.println("Set-bit count: " + countSetBits(number));
+
+        number = 8;
+        System.out.println("Is power of two: " + isPowerOfTwo(number));
     }
 }
