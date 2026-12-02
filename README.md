@@ -40,6 +40,7 @@ Data structures and algorithms, organized by difficulty and module.
 | 28 | Frequency of query elements                   | Build a frequency map once, then answer each query by lookup; average time is `O(N + Q)` with `O(U + Q)` space including output. |      `O(N + Q)`      |      `O(U + Q)`      | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c11/_028_FrequencyOfQueryElements.java) |
 | 29 | First non-repeating element                   | Count frequencies, then scan left to right for the first value occurring once; average time is `O(N)` and space is `O(U)`.      |        `O(N)`        |        `O(U)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c11/_029_FirstNonRepeatingElement.java) |
 | 30 | Count distinct elements                       | Store each value as a map key and return the key count; average time is `O(N)` and space is `O(U)` for `U` distinct values.      |        `O(N)`        |        `O(U)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c11/_030_CountDistinctElements.java) |
+| 31 | Check for a zero-sum subarray                 | Store prefix sums and return when one repeats; repeated sums identify a non-empty zero-sum subarray in average `O(N)` time.       |        `O(N)`        |        `O(N)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c11/_031_CheckZeroSumSubarray.java) |
 
 \* Individual mask operations are `O(1)`; counting set bits takes `O(K)`, where `K` is the number of set bits.
 
