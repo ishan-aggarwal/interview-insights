@@ -43,6 +43,7 @@ Data structures and algorithms, organized by difficulty and module.
 | 31 | Check for a zero-sum subarray                 | Store prefix sums and return when one repeats; repeated sums identify a non-empty zero-sum subarray in average `O(N)` time.       |        `O(N)`        |        `O(N)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c11/_031_CheckZeroSumSubarray.java) |
 | 32 | Count all zero-sum subarrays                  | Store prefix-sum frequencies; if the current sum appeared `K` times, it contributes `K` new subarrays. Average complexity is `O(N)`. |        `O(N)`        |        `O(N)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c11/_032_CountZeroSumSubarrays.java) |
 | 33 | Longest zero-sum subarray                    | Store each prefix sum's first index; repeated sums define zero-sum ranges, and the largest distance gives the longest subarray.   |        `O(N)`        |        `O(N)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c11/_033_LongestZeroSumSubarray.java) |
+| 34 | Least participating learners                | Build final frequencies, find the minimum, then scan the original order to return each least-participating learner once.         |        `O(N)`        |        `O(U)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c11/_034_LeastParticipatingLearners.java) |
 
 \* Individual mask operations are `O(1)`; counting set bits takes `O(K)`, where `K` is the number of set bits.
 
