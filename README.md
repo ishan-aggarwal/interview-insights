@@ -47,6 +47,7 @@ Data structures and algorithms, organized by difficulty and module.
 | 35 | Longest subarray with sum K                   | Match `current - K` against earliest prefix indices; repeated prefix relationships maximize the subarray length in average `O(N)`. |        `O(N)`        |        `O(N)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c11/_035_LongestSubarrayWithSumK.java) |
 | 36 | Check pair with given sum                     | Store previously visited values and check whether the complement `K - value` has already appeared, ensuring the pair uses different indices. |        `O(N)`        |        `O(N)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c12/_036_CheckPairWithGivenSum.java) |
 | 37 | Count pairs with given sum                    | Maintain frequencies of visited values; each value contributes the frequency of its complement `K - value`. |        `O(N)`        |        `O(N)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c12/_037_CountPairsWithGivenSum.java) |
+| 38 | Check subarray with given sum                 | Build prefix sums and check whether two prefix sums differ by `K`; a match identifies a contiguous subarray with sum `K`. |        `O(N)`        |        `O(N)`         | [Solution](src/main/java/com/interviewinsights/learn_dsa/advanced/module1/c12/_038_CheckSubarrayWithGivenSum.java) |
 
 \* Individual mask operations are `O(1)`; counting set bits takes `O(K)`, where `K` is the number of set bits.
 
